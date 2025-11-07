@@ -1,0 +1,44 @@
+body {
+    background: #106ec5;
+
+}
+
+.title {
+    color: rgb(49, 132, 206);
+    text-align: center;
+    font-size: 45px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50px;
+}
+
+.aba {
+    text-align: center;
+    color: rgb(49, 132, 206);
+    padding: 90px;
+    background-color: rgb(141, 190, 236);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 50px;
+    font-size: 30px;
+    
+}
+
+input{
+    padding: 15px;
+    border: none;
+    outline: none;
+    margin-right: 50px;
+    
+}
+
+button {
+    background-color: #106ec5;
+    padding: 15px;
+    width: 25%;
+    color: #faf5f5;
+    font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
